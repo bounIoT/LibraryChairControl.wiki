@@ -13,7 +13,9 @@ Using two LDR sensors -which are connected to Arduino Uno- one is for environmen
 # Team Members
 
 ### Ahmet Ozan Tatlısu
-I am senior computer engineering student at Bogazici University, I am going to start working as full stack developper at TechSign and will graduate in December hopefully :) I have knowledge about almost all popular programming languages like Java, Python, C/C++ , Android and JavaScript.  
+I am senior computer engineering student at Bogazici University, I am going to start working as full stack developper at TechSign and will graduate in December hopefully :) I have knowledge about almost all popular programming languages like Java, Python, C/C++ , Android and JavaScript.
+* E-mail : ahmetozan789@gmail.com / ozan.tatlisu@boun.edu.tr
+* [Linkedin](https://www.linkedin.com/in/ahmet-ozan-tatlısu-635773139/)  
 
 ### Zeki Tel
 
