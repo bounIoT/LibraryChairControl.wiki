@@ -1,6 +1,8 @@
 
 # Description of the project
 
+### Problem
+
 Students can not easily find an available chair or table in the library especially in the final weeks.
 
 Although the libraries includes many useful books, sources and papers, the libraries is used by students to studying, researching, and spending time alone.
@@ -9,13 +11,16 @@ However, the capacity of the library may not be sufficient for these kinds of ac
 
 As a result, the libraries is not used in an efficient way.
 
-# Team Members
+### Solution
 
-Introduce yourself shortly... 
+# Team Members
 
 ### Ahmet Ozan Tatlısu
 I am senior computer engineering student at Bogazici University, I am going to start working as full stack developper at TechSign and will graduate in December hopefully :) I have knowledge about almost all popular programming languages like Java, Python, C/C++ , Android and JavaScript.  
 
+### Zeki Tel
+
+### Mustafa Şişik
 
 # Repository Structure 
 ### Please put the codes under the following folders. 
