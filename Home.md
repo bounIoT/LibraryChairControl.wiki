@@ -17,6 +17,14 @@ I am senior computer engineering student at Bogazici University, I am going to s
 
 ### Zeki Tel
 
+* Hello everyone, I'm Zeki TEL. I am studying Computer Engineering at Boğaziçi University.
+ I am interested in Football, Basketball and other team sports. Also, I like playing computer games.
+ I have worked on Python, Java, C/C++, and MATLAB
+* E-mail : zeki.tel34@gmail.com / zeki.tel @boun.edu.tr
+* [Linkedin](https://www.linkedin.com/in/zeki-tel-bb4325b7/)
+* [Facebook](https://www.facebook.com/sfsdfasf)
+
+
 ### Mustafa Şişik
 
 # Repository Structure 
