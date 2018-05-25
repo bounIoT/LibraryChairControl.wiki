@@ -7,6 +7,10 @@ Describe your project here ...
 
 Introduce yourself shortly... 
 
+### Ahmet Ozan Tatlısu
+I am senior computer engineering student at Bogazici University, I am going to start working as full stack developper at TechSign and will graduate in December hopefully :) I have knowledge about almost all popular programming languages like Java, Python, C/C++ , Android and JavaScript.  
+
+
 # Repository Structure 
 ### Please put the codes under the following folders. 
 * Node: Code for embedded processing and connectivity
