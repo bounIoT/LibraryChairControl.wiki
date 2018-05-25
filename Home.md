@@ -1,7 +1,13 @@
 
 # Description of the project
 
-Describe your project here ...
+Students can not easily find an available chair or table in the library especially in the final weeks.
+
+Although the libraries includes many useful books, sources and papers, the libraries is used by students to studying, researching, and spending time alone.
+
+However, the capacity of the library may not be sufficient for these kinds of activities.
+
+As a result, the libraries is not used in an efficient way.
 
 # Team Members
 
