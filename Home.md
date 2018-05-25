@@ -13,6 +13,8 @@ As a result, the libraries is not used in an efficient way.
 
 ### Solution
 
+Using two LDR sensors -which are connected to Arduino Uno- one is for environment and the other is for seat, sending the data to cloud(Thingspeak) via ESP8266 Wi-Fi module and collecting data from the cloud via an Android application that determines a threshold for availability of the seat according to the value comes from the environment and shows whether the seat is available or not. Also, administration can decide a specific time (1,3,5,10 min etc.) to give permission to student for breaks. When students in a break, seat is in a "pending" state, when break time finished it is "available".
+
 # Team Members
 
 ### Ahmet Ozan Tatlısu
