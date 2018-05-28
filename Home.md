@@ -43,7 +43,7 @@ I am senior computer engineering student at Bogazici University, I am going to s
 ## Please write all necessary comments on your codes. If you have used an open source code, please give the link only with special thanks to the code owner.
 
 ### Hardware setup
-[[https://github.com/bounIoT/LibraryChairControl/tree/master/Figures/HardwareSetup.jpg|alt=octocat]]
+[[https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/HardwareSetup.jpg|alt=octocat]]
 
 Components and boards that you use. Specify board-component connections by writing pin-to-pin connections. Experienced students may prefer drawing schematics.
 
