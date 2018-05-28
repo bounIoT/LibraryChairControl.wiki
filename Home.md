@@ -44,8 +44,7 @@ I am senior computer engineering student at Bogazici University, I am going to s
 
 ### Hardware setup
 
-[https://github.com/bounIoT/LibraryChairControl/Figures/HardwareSetup.jpg|alt=HW Setup]]
-
+![](https://github.com/bounIoT/LibraryChairControl/Figures/HardwareSetup.jpg)
 Components and boards that you use. Specify board-component connections by writing pin-to-pin connections. Experienced students may prefer drawing schematics.
 
 ### Flow of data 
