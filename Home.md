@@ -38,7 +38,7 @@ Hi guys, I am Mustafa Şişik, 4th grade Computer Engineering student at Boğazi
 [[https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/HardwareSetup.jpg|alt=HW Setup]]
 
 # Flow of data 
-
+<img src="https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/FlowOfData.jpg">
 [[https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/FlowOfData.jpg|alt=Flow of Data]]
 
 
