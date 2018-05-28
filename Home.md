@@ -19,7 +19,7 @@ I am senior computer engineering student at Bogazici University, I am going to s
 
 ### Zeki Tel
 
-* Hello everyone, I'm Zeki TEL. I am studying Computer Engineering at Boğaziçi University.
+Hello everyone, I'm Zeki TEL. I am studying Computer Engineering at Boğaziçi University.
  I am interested in Football, Basketball and other team sports. Also, I like playing computer games.
  I have worked on Python, Java, C/C++, and MATLAB
 * E-mail : zeki.tel34@gmail.com / zeki.tel @boun.edu.tr
@@ -29,28 +29,18 @@ I am senior computer engineering student at Bogazici University, I am going to s
 
 ### Mustafa Şişik
 
-# Repository Structure 
-### Please put the codes under the following folders. 
-* Node: Code for embedded processing and connectivity
-* Cloud: Code for cloud
-* UI: Code for user interface(s)
-* Figures
-   * Screenshot(s) of UI 
-   * Hardware Images used in project
-   * Any necessary figure that makes your project clear
-* Others: Please specify
+Hi guys, I am Mustafa Şişik, 4th grade Computer Engineering student at Boğaziçi University. I like watching comedy movies. I love Python and Android.
 
-## Please write all necessary comments on your codes. If you have used an open source code, please give the link only with special thanks to the code owner.
+* E-mail: mustafa.sisik@boun.edu.tr
 
-### Hardware setup
+# Hardware setup
 
 [[https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/HardwareSetup.jpg|alt=HW Setup]]
 
-### Flow of data 
+# Flow of data 
 Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
 
-### Development Environment
-In this part, describe your development environment. Mainly,
-* Development Operating System such as ubuntu 16.04.1
-* Development tools(nodeJs, react, node-RED etc., mongoDB) with exact version such as node-RED v0.17
-* System Configurations for each file existing in Repository
+# Development Environment
+
+* Development Operating System: Ubuntu 16.04
+* Development Tools: Arduino IDE, Thingspeak and Android Studio.
