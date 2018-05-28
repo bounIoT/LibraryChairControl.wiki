@@ -38,7 +38,9 @@ Hi guys, I am Mustafa Şişik, 4th grade Computer Engineering student at Boğazi
 [[https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/HardwareSetup.jpg|alt=HW Setup]]
 
 # Flow of data 
-Draw flow of data in your **implementation**. At each node, specify the name of the code that processes the input data and produces the output. Note that the code name, input data name, output name must be consistent with the names at the Code part.
+
+[[https://github.com/bounIoT/LibraryChairControl/blob/master/Figures/FlowOfData.jpg|alt=Flow of Data]]
+
 
 # Development Environment
 
